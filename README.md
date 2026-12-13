@@ -1,6 +1,6 @@
 # NOLA History: a New Orleans Historical Layar archive
 
-An archive of Jaelle Scheuerman’s location-based augmented reality integration for **New Orleans Historical**. The project connected historical stories and photographs to their geographic locations, allowing people to encounter local history through the Layar mobile app.
+An archive of Jaelle Scheuerman’s location-based augmented reality integration for **New Orleans Historical**, developed while she was Manager of Technology Initiatives at Tulane’s Newcomb College Institute and as part of an Augmented Reality course during her master’s studies in Human–Computer Interaction at Iowa State University. The project connected historical stories and photographs to their geographic locations, allowing people to encounter local history through the Layar mobile app.
 
 The preserved experience appears as **NOLA History** in the screenshots below. A person could view nearby places, select a historical image, read a short description, and follow a link to the full story. In the camera view, historical material appeared over the present-day surroundings.
 

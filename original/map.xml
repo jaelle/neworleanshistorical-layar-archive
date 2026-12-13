@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.0">
+    <Document>
+        <name>Omeka Items KML</name>
+                <Style id="item-info-balloon">
+            <BalloonStyle>
+                <text><![CDATA[
+                    <div class="geolocation_balloon">
+                        <div class="geolocation_balloon_title">$[namewithlink]</div>
+                        
+                        <div class="geolocation_balloon_description">$[Snippet]</div>
+                    </div>
+                ]]></text>
+            </BalloonStyle>
+        </Style>
+                <Placemark>
+            <name><![CDATA[Buddy Bolden First King of Jazz Part II]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/362" class="view-item">Buddy Bolden First King of Jazz Part II</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Video documentary produced in 1996 to commemorate the 65th anniversary of the death of jazz trumpeter Buddy Bolden and the unveiling of a monument in…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/362" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/4516af33ab1e7a721884a463e2ab30b8.jpg" alt="Don Marquis, author of In Search of Buddy Bolden, dedicated much of his life to researching Bolden and his influence on New Orleans music history. The commemorative marker was dedicated in 1996 by Delgado Community College, whose campus abuts Holt Cemetery. Bolden&amp;#039;s grave is unmarked and its location remains unknown.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Dan Meyer"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.1045421,29.9839408</coordinates>
+            </Point>
+                        <address><![CDATA[635 City Park Ave. New Orleans, LA]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Buddy Bolden First King of Jazz Part I]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/361" class="view-item">Buddy Bolden First King of Jazz Part I</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Video documentary produced in 1996 to commemorate the 65th anniversary of the death of jazz trumpeter Buddy Bolden and the unveiling of a monument in…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/361" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/4693a15e4155bc3dcd139a36da1f0644.jpg" alt="Left to right, back row: William Warner, William Cornish, Charles &amp;quot;Buddy&amp;quot; Bolden, James Johnson. Front row: Frank Lewis (seated) and Jeff &amp;quot;Brock&amp;quot; Mumford (seated). Some controversy exists regarding whether the image was initially printed backwards. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Louisiana State Museum"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.0746176,29.9517563</coordinates>
+            </Point>
+                        <address><![CDATA[S. Rampart and Perdido]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Carrollton&#039;s First Ferry]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/358" class="view-item">Carrollton&#039;s First Ferry</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Earliest ferry service from Carrollton across the Mississippi River to the West Bank area known as Nine Mile Point was operating by 1845. Rowers…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/358" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/47f71d912670b027946a19a4e3de121c.jpg" alt="The setback of the levee in the 1890s means the exact spot would now be in the river. The batture beyond the river end of Cambronne Street comes closest to the site."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.136789767737,29.944826139051</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Pontchartrain Causeway Assoc. vs. Watson-Williams &amp; Co.]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/347" class="view-item">Pontchartrain Causeway Assoc. vs. Watson-Williams &amp; Co.</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Times-Picayune reported substantially on updates regarding two bids which the Louisiana Highway Commission was deliberating. Sometimes the paper…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/347" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/deac6a47b1a998f06062215cf0cb90f3.jpg" alt="Those interested in viewing the complete document can see how much effort went into winning public opinion.  This is a comparison sponsored by the Pontchartrain Causeway Association, so it naturally presents a biased assessment.  Regardless of said bias, reading  through the many editorials and advertisements that weighed in on the debate suggests  that the Pontchartrain Causeway bridge was favored by locals over the Watson-Williams Bridge."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.114104321484,30.020800352805</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[O-K Line: Railroad Collision at Southport, 1926]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/312" class="view-item">O-K Line: Railroad Collision at Southport, 1926</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[On the evening of November 18, 1926, a railcar of the Orleans-Kenner Traction Co. (popularly called the &quot;O-K Line&quot;) was traveling through Southport…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/312" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/9896faac04b18df6e8a285a8e80042f7.jpg" alt="This image was taken from the track of the O-K Line looking toward the city.  The O-K tracks were located in what is now the median of Jefferson Highway, which was then in the process of being extended from Shrewsbury Road to South Claiborne Avenue at the parish line.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+ November 18, 1926 photography by A. Pelle.  Courtesy of Louisiana Division/City Archives, New Orleans Public Library."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.13380246449,29.964638746097</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[O-K Line: S. Rampart Station &amp; Overview]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/310" class="view-item">O-K Line: S. Rampart Station &amp; Overview</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The headquarters and downtown station of the Orleans-Kenner Electric Railway were located at 127 South Rampart Street between Canal Street and Tulane…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/310" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/bb301fa01cef2aa1eee1fb68fa50ffd5.jpg" alt="This photo shows a line of O-K trailers reserved for an excursion, sitting in front of the downtown terminus on South Rampart Street, sometime between 1915 and 1918.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+ H. George Friedman&amp;#039;s, &amp;quot;New Orleans Streetcar Album.&amp;quot;"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.073334744458,29.95486018434</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Living with Hurricanes: Katrina and Beyond Exhibit]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/303" class="view-item">Living with Hurricanes: Katrina and Beyond Exhibit</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[&quot;Living with Hurricanes: Katrina and Beyond&quot; is a Louisiana State Museum exhibition presenting the history and science of these massive storms –-…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/303" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/273a852789dd33b86ea1068802154757.jpg" alt="Fats Domino&amp;#039;s damaged grand piano serves as the central element as museum visitors enter the exhibit. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Photograph: Mark Sindler"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.0633417,29.9579555</coordinates>
+            </Point>
+                        <address><![CDATA[751 Chartres new orleans]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[O-K Line: Harahan Barn &amp; Ferry Crossing]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/300" class="view-item">O-K Line: Harahan Barn &amp; Ferry Crossing</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[About midway through Jefferson Parish, the Orleans-Kenner interurban (or O-K Line) passed through the village of Harahan. The company&#039;s car barn and…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/300" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/49df35151b538263a6d08f02fe1e9798.jpg" alt="This photo, taken during the inaugural year of service, shows the tracks of O-K Line and the adjacent public road (soon to become Jefferson Highway) passing underneath the Illinois Central/Southern Pacific Railroad ferry incline at Harahan.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+This ferry service was rendered unnecessary after the combination railroad-vehicular Huey P. Long Bridge opened in December 1935.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+ &amp;quot;Glimpses Along the &amp;#039;O.-K.&amp;#039; Interurban Trolley Line,&amp;quot;  The Times-Picayune, September 19, 1915.  "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.190836956982,29.938236461161</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[O-K Line: Kenner Depot &amp; Felix Park]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/298" class="view-item">O-K Line: Kenner Depot &amp; Felix Park</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The town of Kenner was the western (or upper) terminus of the Orleans-Kenner interurban line from 1915 until service was discontinued in…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/298" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/3aca61011b50023bca39661966475f92.jpg" alt="A rare view of an O-K Line car at the Kenner terminus soon after its opening in 1915.  This car was borrowed from the New Orleans City Rail Road Co. as the O-K Line&amp;#039;s dedicated cars would not be delivered until the following February.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+The O-K was later extended to the St. Charles Parish line in what was then known as Hanson City.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&amp;quot;Glimpses Along the &amp;#039;O.-K. Interurban Trolley Line,&amp;quot;  The Times-Picayune, September 19, 1915. "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.246669819836,29.973226727278</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Early Ferry Service]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/290" class="view-item">Early Ferry Service</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Since the founding of New Orleans in 1718, the Mississippi River proved crucial in the city&#039;s development as a colonial French and Spanish port.…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/290" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/bbe63ca731b98a32dfd758c178ac51dc.jpg" alt="Successful bidders awarded leases for ferry services from the foot of Canal Street to the left bank were to provide a floating bridge and staging area for vehicles and passengers to gain access to the boat. Ferry operators were also responsible for buildings, lighting, boats, roadways, and labor.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Photographer: Theodore Lilienthal, Public Domain."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.06252007771,29.949838717427</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Inner Harbor Navigation Canal (Industrial Canal) and the Lower Ninth Ward]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/289" class="view-item">Inner Harbor Navigation Canal (Industrial Canal) and the Lower Ninth Ward</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Now known as the historic Lower Ninth Ward, this area orginated as a cypress swamp featuring many bayous.  In this rural setting, residents enjoyed…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/289" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/59eaea7971ef50c1f648f2328ce20cb2.jpg" alt="In 1949, before the construction of the Judge Seeber (Claiborne Avenue) Bridge, the neighborhood was sparsely populated. Homes were interspersed with farms or undeveloped squares. Most streets were unpaved, and some of them had not yet been extended very far above St. Claude Avenue and away from the Mississippi River.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Louisiana Division/City Archives, New Orleans Public Library"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.024797490125,29.967761734225</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Lower Ninth Ward Levee Breaches in 2005]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/288" class="view-item">Lower Ninth Ward Levee Breaches in 2005</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Pre-Katrina, the area immediately in front of the east breaches of the Inner Harbor Navigation Canal (a.k.a. the Industrial Canal) was a dense,…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/288" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/be239e04d8c01be4e6f2c61cd3196f7b.jpg" alt="During the deluge, houses were removed from their foundations and cars were tossed like toys.  This photograph is near the south east side breach of the Industrial Canal.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Laura Deakle, &amp;quot;Online Image Contribution, Hurricane Digital Memory Bank.&amp;quot; Hurricane Digital Memory Bank, Object #186 (November 18, 2005, 1:52 pm)"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.0212193,29.9764943</coordinates>
+            </Point>
+                        <address><![CDATA[1800 surekote Drive New Orleans]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Desire Neighborhood: destroyed to build Desire Housing Development]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/287" class="view-item">Desire Neighborhood: destroyed to build Desire Housing Development</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[I am taking the opportunity to defend the integrity of our African-American community in the Upper Ninth Ward. These photographs depict our…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/287" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/6918f79582134f738d5b21e1ff9b095f.jpg" alt="This photograph was taken when they lived in the St. Bernard Housing Development before moving to Los Angeles. I joined them in California about a decade later when I attended Los Angeles City College. After moving to California, my brother-in-law worked for the Bethlehem Steel Company."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.032779744153,29.990064258821</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Hogwarts]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/277" class="view-item">Hogwarts</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Welcome to Hogwarts, New Orleans style! Here in New Orleans, we have our own way of doing things, and Summer at Hogwarts is no exception. Hogwarts…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/277" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/894fec0b1e3e5c6bc61291eb69c486f1.jpg" alt="Headmistress Coleen Murphy is second from right in the red hat. Her son Nash is next to her."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.109340718274,29.940690897465</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[London Avenue Canal Levee Breach in 2005]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/276" class="view-item">London Avenue Canal Levee Breach in 2005</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In 1965, Hurricane Betsy demonstrated that a major hurricane could overtop the earthen levees of the London Avenue Canal. So the Army Corps of…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/276" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/4b13f6ffac74e7a206eb727b3f0c831a.jpg" alt="Aerial photo by NOAA August 31, 2005. Note a home (upper left) pushed into the middle of the street from catastrophic force of water flowing through breach.  "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.069101,30.0121286</coordinates>
+            </Point>
+                        <address><![CDATA[5300 Warrington Drive New Orleans]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[17th Street Canal Levee Breach in 2005]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/275" class="view-item">17th Street Canal Levee Breach in 2005</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In 1965, Hurricane Betsy demonstrated that a major hurricane could overtop the earthen levees of the 17th Street Canal. So the Army Corps of Engineers…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/275" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/f61203b359158f9dc69e79e5d66048f8.jpg" alt="Post Katrina, the repaired breach site of the 17th Street Canal consists of a new flood wall in the T-wall design rather than I-wall design.  A T-wall is a reinforced concrete structure supported by foundation pilings with a non-structural steel sheet pile assembly beneath the levee.  T-walls are not typically earth supported, are a significantly sturdier design, and are also three or more times more expensive to build than I-walls. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Interagency Performance Evaluation Task Force report"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.120713284497,30.017788831927</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Civil Defense Control Center]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/274" class="view-item">Civil Defense Control Center</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In the decade following World War II, the United States formulated a Civil Defense initiative that would attempt to preserve order during a nuclear…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/274" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/1f351e065a8f5c85c0326ec432f0fdb1.jpg" alt="&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Louisiana Division/City Archives, New Orleans Public Library"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.114275982861,30.017417240086</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Ridgewood Preparatory School ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/270" class="view-item">Ridgewood Preparatory School </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Ridgewood Preparatory School for boys was founded in 1948 by Ottis O. Stuckey and Albert J. Kern. Its first campus was located at 221 North Line…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/270" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/3c0d4e99f5a0b4d21faa02367c6f423e.jpg" alt="Entrance Hall, 1948"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.1269721,29.9761912</coordinates>
+            </Point>
+                        <address><![CDATA[221 Northline Ave Metairie]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Jackson Barracks]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/267" class="view-item">Jackson Barracks</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Jackson Barracks was established as a result of the Federal Fortifications Act, which was crafted in response to the War of 1812. Congress realized…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/267" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/1b9d4dc4ded4bfadb4a80bd121c3a5e0.jpg" alt="Originally built as an old Plantation House, now rebuilt after Hurricane Katrina as Officers&amp;#039; Quarters.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Louisiana Division/City Archives, New Orleans Public Library"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.00733094502,29.957609984639</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Pelican Stadium]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/266" class="view-item">Pelican Stadium</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In 1908, Pelican Park opened on South Carrollton Avenue, situated between Palmyra and Banks Streets. In 1915, sections of the stadium were dismantled…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/266" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/c1e624b4ec66c34378aec9311a543c99.jpg" alt="Pelican Stadium New Orleans, 1934.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of Wikimedia Commons"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.106250813489,29.968280543534</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[St. Mary&#039;s Assumption Catholic Church ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/265" class="view-item">St. Mary&#039;s Assumption Catholic Church </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[St. Mary&#039;s Assumption was built by German Catholics in 1858 in Baroque-style architecture. A room behind the High Altar contains the Seelos Museum,…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/265" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/54fd6ce18d8703bf0127122eede639f2.jpg" alt="The Church&amp;#039;s interior and exterior ornamentation make it a striking example of German Baroque architecture. &lt;br /&gt;<br />
+ &lt;br /&gt;<br />
+ &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Father Byron Miller."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.074215,29.929497</coordinates>
+            </Point>
+                        <address><![CDATA[2030 Constance Street, New Orleans LA]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Girod Cemetery]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/262" class="view-item">Girod Cemetery</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Girod Cemetery was the city&#039;s oldest Protestant cemetery, opened by the wardens of Christ Church in 1822. The cemetery had fallen into disrepair…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/262" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/2f9af9563743674aa56eabf8907bc000.jpg" alt="George Francois Mugnier&amp;#039;s photograph reveals some of the 2300 wall vaults that surrounded more than one thousand family tombs.  The cemetery also contained more than one hundred benevolent society tombs.  According to late historian Leonard Huber, &amp;quot;Girod was the yellow fever and cholera cemetery&amp;quot; because it contained thousands of the people killed by epidemics in the mid-1800s.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of the Louisiana Division/City Archives, New Orleans Public Library"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.079342892651,29.948314139197</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Praline or &quot;Plarine&quot; Vendors]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/259" class="view-item">Praline or &quot;Plarine&quot; Vendors</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Pralines are thought to have originated in seventeenth-century France when the chef of César, duc de Choiseul, Comte du Plessis-Praslin coated…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/259" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/d42f1f89b7d2142452ff72428cf6166d.jpg" alt="Pralines are thought to have originated in seventeenth-century France when the chef of Marshal du Plessis-Praslin coated almonds with sugar. When the French settlers came to Louisiana, the creolization process led to a new form of the treat.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image: Public Domain&lt;br /&gt;<br />
+"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.063292553906,29.957647166275</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[17th Street Canal History]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/236" class="view-item">17th Street Canal History</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Seventeenth Street Canal originated in the mid-1800s as a drainage canal paralleling the Jefferson and Lake Pontchartrain Railway, which connected…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/236" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/48cbe1641a30e41a19a3c34abfdeee77.jpg" alt="Viewed from the Bucktown end of the Canal, one sees the houses and boathouses that continued to exist on the Jefferson Parish side of the canal until levee improvements a few years later.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Louisiana Division/City Archives, New Orleans Public Library"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.121829083447,30.018680646665</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Avondale Save Our Shipyard Campaign]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/211" class="view-item">Avondale Save Our Shipyard Campaign</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In July 2010,  Avondale Shipyard owner Northrup-Grumman announced that Avondale would be closed by the end of the year, moving all operations to…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/211" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/eb7f04fa6cb0ee48e700b8f0ba48b2e3.jpg" alt="The logo adopted for the Avondale Save Our Shipyard campaign. Individuals involved in the campaign included small business owners, local and regional faith community leaders, academics, students, workers, and countless others. Several members of the National Football League Players Association who played for the New Orleans Saints were included among campaign supporters.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Courtesy of Jason Woodward."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.068871548657,29.949040925888</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Avondale Marine Ways, Inc. ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/210" class="view-item">Avondale Marine Ways, Inc. </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Founded in 1938 as Avondale Marine Ways, Inc., Avondale Shipyard has long been a centerpiece of the economy of New Orleans and much of Southeast…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/210" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/d42014ea6a614bef0570db435446056a.jpg" alt="This March 22, 1954 advertisement announces the opening of Avondale Marine Ways&amp;#039; Avoncraft division. Avondale was invested not only in the maritime and shipbuilding industries but in construction as well. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Collection of Andrew Brooks"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.2036868,29.9129834</coordinates>
+            </Point>
+                        <address><![CDATA[Avondale, LA]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Segregation in City Park]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/203" class="view-item">Segregation in City Park</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Until 1958, all park amenities, including the playground, were restricted to white residents.  African American children and families were banned from…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/203" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/ae82d99106973edb7db9e1ab6ec059fc.jpg" alt="Children in Hyams Wading Pool, located in the amusement park. City Park was officially integrated in 1958, but some amenities remained off-limits to African-American children into the 1960s.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of Wikimedia Commons. "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.095006993298,29.986384410249</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[After the Alley]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/201" class="view-item">After the Alley</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Stroll past the Newman bandstand to one last imaginative view of the vastness of the Main Building with the Mexican Mining Pavilion beside it. The…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/201" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/2f333b6483ad25ef6564e304464bc7b6.jpg" alt="Image courtesy of Miki Pfeffer"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.130755475049,29.926521271933</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[On to the Alley of Oaks]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/199" class="view-item">On to the Alley of Oaks</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Continue on the path in the direction you have been traveling, along the Olmsted lagoon. Soon you arrive at one end of the Foucher alley of oaks,…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/199" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/4f3fb2aa4494f78792736ec0b7c8d014.jpg" alt="Image courtesy of Miki Pfeffer."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.126936009412,29.925628629545</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Special Departments in the Government and States Building]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/198" class="view-item">Special Departments in the Government and States Building</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Much to the dismay of New Orleans women, management chose a northern celebrity to head the Woman&#039;s Department. However, Julia Ward Howe, author of the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/198" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/9b53ff463919dd95ce3cc92735886aef.jpg" alt="Image courtesy of Ken Speth. Private collection."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.124361088757,29.931244704636</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Government and States Building and Exhibits]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/197" class="view-item">Government and States Building and Exhibits</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[To the right of where you sit was the Government and States Building, still partially under construction when the exposition opened. By January and…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/197" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/54e3b2b5ced45f4e588e3ef618c80c1d.jpg" alt="Image courtesy of Ken Speth. Private collection."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.123931935315,29.93210010548</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Ghosts of the 1884 Cotton Centennial Exposition]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/196" class="view-item">Ghosts of the 1884 Cotton Centennial Exposition</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Imagine yourself in a mule-drawn streetcar or private carriage being transported to Exposition grounds. Hear the hooves on a shell road constructed…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/196" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/6072d52710f01975018daa480374bb9f.jpg" alt="Image courtesy of Ken Speth. Private collection."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.127579739575,29.929645457247</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Approaching the (former) Entrance on Prytania]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/194" class="view-item">Approaching the (former) Entrance on Prytania</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Cross over to the path along the side of the park that is Exposition Boulevard. Walk along and admire the houses on your way to Prytania Street, main…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/194" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/fe05e123ec0a0a66295fbf021db85ab2.jpg" alt="Image courtesy of Miki Pfeffer."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.124361088757,29.928157762185</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Stroll the Path to Prytania Street]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/193" class="view-item">Stroll the Path to Prytania Street</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Take a few moments here to enjoy the activity in the park and the beauty of the entrance. As you face the entrance again, Tulane and Loyola…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/193" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/3e51dbcab47161c98f958bff4b18f080.jpg" alt="Image courtesy of Miki Pfeffer"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.122601559644,29.932955498971</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[From the Water&#039;s Edge]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/192" class="view-item">From the Water&#039;s Edge</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In the eighteenth century, working sugar plantations existed on this land. They faced the Mississippi River, which is straight ahead about a half…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/192" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/cab56e1e06a2a91e6cfb5e08449825dc.jpg" alt="Straight ahead, the Cotton Centennial Exposition&amp;#039;s Main Building loomed. In 1884, it was larger than any building in the world. &lt;br /&gt;<br />
+Image courtesy of Miki Pfeffer."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.123974850659,29.933848075644</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Enter the World of the World&#039;s Fair]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/191" class="view-item">Enter the World of the World&#039;s Fair</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[From December 16, 1884 until June 1, 1885, the spectacular World&#039;s Industrial and Cotton Centennial Exposition covered these grounds with gigantic…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/191" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/966be95f4f3846f1583a4b67dee309b5.jpg" alt="St. Charles Avenue entrance to Audubon Park. Image courtesy of Miki Pfeffer."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.123159459119,29.934443122311</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Termites and Historic Preservation]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/188" class="view-item">Termites and Historic Preservation</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[While termites have lived and thrived in the world for over two hundred million years, the truly destructive subterranean Formosan termites did not…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/188" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/cf2949938fd25559e5716bfdaa0fe9e2.jpg" alt="Note how much of the column the termites have destroyed, perhaps in a single season.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image Courtesy of the Louisiana Division/City Archives, New Orleans Public Library."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.065266659741,29.95575088508</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Broadway Campus Gymnasium, Pool, and Woodward Way]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/182" class="view-item">Broadway Campus Gymnasium, Pool, and Woodward Way</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In 1923, a new gymnasium was built on campus, along with an annex that housed a swimming pool, thanks to the assistance of Mr. Irby. Besides a new…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/182" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/0d903ea8d1c022923410db231f6c498b.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.121281912808,29.941918092907</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Doris Hall]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/177" class="view-item">Doris Hall</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[When it was built in 1925, Doris Hall, was home to 28 girls.  It was named for Doris Zemurray Stone, herself a graduate of Radcliffe College and the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/177" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/92c3152da2d772af2048c9686f5c1efe.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.119200518613,29.942099551899</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Newcomb Hall]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/176" class="view-item">Newcomb Hall</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[From the first day Newcomb College opened its doors on the Broadway campus, Newcomb Hall was the heart of the school. As the administrative stronghold…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/176" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/1bc5fd48479ded9e19fd4bea1ed3557f.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.122022202496,29.941592701651</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Dixon Hall]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/175" class="view-item">Dixon Hall</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Dixon Hall was built in 1929 to house a music building, auditorium, library, and a memorial to President Dixon, who retired in 1919 after 32 years.…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/175" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/baefe705096e7f0d89a30b1f20341ba7.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.121614506726,29.940588630494</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[New Doris Hall]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/173" class="view-item">New Doris Hall</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[New Doris Hall was built, along with Butler and Johnston Hall, after 1954 to accommodate the explosion of applicants to Newcomb. Of the three…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/173" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/35b1763870f584943de5a087983c1ab1.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.119688680653,29.942198707298</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Warren House]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/172" class="view-item">Warren House</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The construction of Doris Hall was followed in 1928 by the construction of a larger dormitory, Warren Newcomb House.<br />
+<br />
+Warren House is named for the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/172" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/a3fb0744a34657d4a9697a7344392148.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.120015910153,29.941592701651</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Myra Clare Rogers Memorial Chapel ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/170" class="view-item">Myra Clare Rogers Memorial Chapel </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In his book, “A Brief History of H. Sophie Newcomb Memorial College 1887-1919: A Personal Reminiscence,” President Dixon mentioned that the move…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/170" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/8e2daeeca58ead027839e68e17338bbe.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.122977068906,29.941777818618</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[An Overview of the Newcomb College Broadway Campus: 1918 to Present ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/168" class="view-item">An Overview of the Newcomb College Broadway Campus: 1918 to Present </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In 1908, the present Newcomb Campus was purchased for $434,672. This campus includes the entire second block of Audubon place, and two squares bounded…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/168" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/b5b161a18f7eb4ba1cd01f5f63db536e.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.121357014661,29.941304497079</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Naval Air Station &amp; University of New Orleans]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/143" class="view-item">Naval Air Station &amp; University of New Orleans</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[In the fall of 1940, the Navy began improving its primary flight training facilities by building up its system of Naval Reserve air bases, among them…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/143" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/151cda2730c4fa1f87823d76901431aa.jpg" alt="The University of New Orleans purchased the site of the former Pontchartrain Beach amusement park and developed a Research and Technology park.  Notice how far back the shoreline has receded.  After Hurricane Katrina in 2005, the levees were fortified and pushed out further making the beach much smaller.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+University of New Orleans Archives, Louisiana and Special Collections Department, Earl K. Long Library, University of New Orleans."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.069901516919,30.030087736005</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Mules and Modernization]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/137" class="view-item">Mules and Modernization</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Facing Jackson Square, one should see a line of mules and their drivers ready to take visitors on a trip around the French Quarter. Now a tourist…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/137" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/1232255e42d7fbbf8fb08a4ca8a3e489.jpg" alt="Notice how the artist has depicted the mule as gaunt or sickly. Before the streetcars were electrified, it would not have been uncommon to see these overworked animals all over the city.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image is in the Public Domain, Courtesy of Wikimedia Commons."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.062133839612,29.956977894689</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Mosquitoes and Yellow Fever]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/132" class="view-item">Mosquitoes and Yellow Fever</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[As you stand in front of the fountain in Jackson Square or walk through the French Quarter peering into courtyards and hearing the faint trickle and…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/132" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/dd34aebf5b4938c9b25e35551e0047b0.jpg" alt="The camp seen here, Fort Vigilant, was established outside of Baton Rouge during the 1897 Yellow Fever outbreak. Unsure of how it was transmitted, officials sought to keep the disease from decimating that city by setting up quarantine camps.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image is in the Public Domain, Courtesy of Wikimedia Commons."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.06282048512,29.957349712793</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Wharf Rats, the Plague, and Public Health]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/131" class="view-item">Wharf Rats, the Plague, and Public Health</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[New Orleans has been a major port since the early 18th century. Until the 1960s, warehouses stood along this part of the river. These warehouses or,…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/131" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/377607bde9989f528d23537e03e149ac.jpg" alt="The plague came to New Orleans via its port in 1914. In order to stop its spread, the city undertook a major rat eradication project.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image is in the Public Domain, Courtesy of Wikimedia Commons."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.06282048512,29.955193148433</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Town of Lake Catherine]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/121" class="view-item">Town of Lake Catherine</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[While inside the fort, climb to the top of the parapet in the far right corner (when viewed from the entryway). Look in a south-easterly direction…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/121" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/cd1f7ada84d2ded77b65de14acc745b3.jpg" alt="The town was founded near the railroad tracks where it intersected Unknown Pass."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.708029625443,30.115048328867</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Fort Pike]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/120" class="view-item">Fort Pike</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Fort Pike, named after General Zebulon Montgomery Pike, was completed in 1828. It originally was named Fort Petite Coquilles after the structure it…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/120" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/7d143d2a9559898ec305b99afa0e7a49.jpg" alt="Fort Pike Historical Plaque"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.7371155,30.1662457</coordinates>
+            </Point>
+                        <address><![CDATA[fort pike]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Fort Petite Coquilles]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/119" class="view-item">Fort Petite Coquilles</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[From the parking lot of Fort Pike, look in the north-northwesterly direction underneath the bridge towards the red-roofed bait store and marina (see…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/119" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/39fcc0d29caddff4198995fc0e22eba2.jpg" alt="Past the harbor and at the edge of Lake Ponchartrain is where the remains of Fort Petite Coquille are hidden by the tides."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.747157690552,30.164909969927</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Fort Pike Volunteer Fire Department]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/118" class="view-item">Fort Pike Volunteer Fire Department</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Fort Pike Volunteer Fire Department has served the Rigolets community since 1956. In its earliest days, if a fire began in the Lake Catherine…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/118" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/f9d4816f7658ffe5a07a0aacfbd82e4e.jpg" alt="This building was built after the old structure was destroyed by Hurricane Katrina in 2005."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.739990828064,30.162757922296</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Fort Macomb]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/117" class="view-item">Fort Macomb</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Previously named Fort Wood, it was built around 1815 on the site of an older fort named Chef Menteur. Nine miles from Fort Pike, architect Simon…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/117" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/bfbbc58416cc2311b48c669403bc3681.jpg" alt=""/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.8042289,30.0646437</coordinates>
+            </Point>
+                        <address><![CDATA[fort macomb]]></address>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Peristyle]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/116" class="view-item">Peristyle</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Peristyle was created as a platform for dancing while listening to music performances at the nearby band stand. It was originally called the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/116" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/a44ea7188ace7e6e138f39d16d1ce14f.jpg" alt="One of the men in this 1910 photograph is John R. Nicolini of New Orleans, who was visiting the newly dedicated City Park with his friends. The photo is part of the Bogan and Nicolini Family photo collection, which is part of the DeMajo Family Archives. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of John DeMajo&lt;br /&gt;<br />
+www.museumofyesterday.org"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.095521977429,29.985046249682</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Famous Oaks ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/115" class="view-item">Famous Oaks </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[City Park is known for having one of the largest collections of mature live oaks in the world. The oldest is rumored to be up to 800 years old,…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/115" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/21d934c0083a61146ae43f8c6d3aa46c.jpg" alt="Image courtesy of Kimberly Jochum "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094964077954,29.983819586653</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Langles Bridge ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/114" class="view-item">Langles Bridge </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Langles Bridge is located near the south side of the Timken Center, formerly known as the Casino building. This original stone bridge is dedicated…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/114" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/dfb5249724d23a95e3642da9043556e0.jpg" alt="A 1910 photograph taken by John R. Nicolini depicts his wife, Mrs. Amy Tesson Nicolini. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of  John DeMajo. http://www.museumofyesterday.org&lt;br /&gt;<br />
+The photo is located in the the Bogan-Nicolini Family photo collection."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094706585889,29.984377162636</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Popp&#039;s Bandstand]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/113" class="view-item">Popp&#039;s Bandstand</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[John F. Popp was a park visitor with a penchant for classic style architecture and music. He was determined to construct a bandstand for the park that…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/113" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/cefa890d92403a66759509e8ea3d7149.jpg" alt="In 1926, the bandstand hosted a debate over a name change to the park. Some citizens and organizations rallied behind the name Bienville Park. The police were called because the crowd was large and volatile.  In the end, the park’s board felt that the majority of the public preferred the name City Park so the name persevered.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of Kimberly Jochum."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094749501233,29.985343620255</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Timken Center]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/112" class="view-item">Timken Center</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Built in 1912, the Casino was conceived as a combined refreshment stand and administrative center. The upper floor of the Casino once housed the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/112" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/243ab3dd3e73fedba013e766575038b3.jpg" alt="Image courtesy of Wikimedia Commons. "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094663670544,29.985083421052</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[General Beauregard Statue]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/111" class="view-item">General Beauregard Statue</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The General Beauregard equestrian statue stands at the main entrance to City Park. Designed by Alexander Boyle, better known for creating the city&#039;s…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/111" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/4c4cf7216db4af7aa66dbcf12cf9ed65.jpg" alt="Beauregard  was referred to as the &amp;quot;Napoleon in Gray.&amp;quot; He is seldom recognized as an author, civil servant, politician, and inventor.&lt;br /&gt;<br />
+Image courtesy of Kimberly Jochum.&lt;br /&gt;<br />
+"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.089642575269,29.984005445662</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Allard Grave ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/110" class="view-item">Allard Grave </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[1777 marked the birth of Louis Allard, son and heir of the affluent Creole family of Francoise Lorreins and Jean Allard. One narrative of Louis…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/110" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/636829f8f889bf9f8a85592fa5c7db2d.jpg" alt="Over time, many writers chronicled what they considered to be Allard’s “sad and romantic” story, seldom referring to his statesmanship during Spanish, French, and American rule, or to his scholarly studies and published work.&lt;br /&gt;<br />
+Image courtesy of Kimberly Jochum."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094148686414,29.985864016616</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Dueling Oak ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/109" class="view-item">Dueling Oak </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Many myths are associated with the &quot;Dueling Oaks.&quot; An 1892 Times-Democrat article noted that &quot;Blood has been shed under the old cathedral aisles of…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/109" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/d7842cae3f282fb5e5364d3d36ccd815.jpg" alt="This is the last hand-painted sign still in existence.  Once displayed throughout City Park, these signs were created by Mrs. Joy Luke in her office on the second floor of the Casino building, which is now called the Timken Center. This one is located in front of the remaining Dueling Oak. The other famous oak was lost in 1949. In removing the dead tree, city park workers uncovered a pair of eyeglasses, which a local optometrist and City Park Board Member pronounced to be 100 years old; two large knives were also discovered.&lt;br /&gt;<br />
+Image courtesy of Kimberly Jochum.&lt;br /&gt;<br />
+"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.094019940381,29.986087042793</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[New Orleans Museum of Art ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/108" class="view-item">New Orleans Museum of Art </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Opened as the Isaac Delgado Art Museum in 1911, it was renamed the New Orleans Museum of Art in 1971. In the early 1900’s, wealthy sugar broker…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/108" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/8834c17a100cf6dd5d801bd6a523f822.jpg" alt="Image courtesy of Wikimedia Commons &lt;br /&gt;<br />
+"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.093290379529,29.986384410249</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Monteleone Gate ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/107" class="view-item">Monteleone Gate </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Two 25 foot marble pylons mark the Esplande Avenue entrance to City Park. They were erected in memory of Park Commissioner Anthony Monteleone…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/107" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/edcda1b50efbc1dada568790ac11f0c6.jpg" alt="These birds are also commonly spotted throughout the park.&lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of Kimberly Jochum."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.089771321301,29.984005445662</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Origins of New Orleans City Park ]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/106" class="view-item">Origins of New Orleans City Park </a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[Before the French colonized Louisiana, Native Americans lived on the land that is now City Park. Bayou St. John  was part of a  trade route commonly…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/106" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/dc2124d4dafbbcc9403f0f9ca28981c4.jpg" alt="This depicts the Allard property, which was situated at the confluence of Bayous Metairies and St. John. The latter flowed into Lake Pontchartrain, thus allowing ready access to commercial shipping. &lt;br /&gt;<br />
+&lt;br /&gt;<br />
+Image courtesy of Wikimedia Commons. &lt;br /&gt;<br />
+"/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.091917088513,29.984637363689</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[West Rigolets Lighthouse]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/97" class="view-item">West Rigolets Lighthouse</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[From your position in the parking lot, look towards the overpass leading to the northeast. Underneath the bridge you can see the point where the…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/97" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/34c95f11ebe0845d92217eea8374f887.jpg" alt="Photo courtesy of the United States Coast Guard Historian&amp;#039;s Office. "/>
+</a>]]></description>
+            <Point>
+                <coordinates>-89.7430582552,30.174439084154</coordinates>
+            </Point>
+                    </Placemark>
+                <Placemark>
+            <name><![CDATA[Clio streetcar, early 1900s]]></name>
+            <namewithlink><![CDATA[<a href="/items/show/2" class="view-item">Clio streetcar, early 1900s</a>]]></namewithlink>
+            <Snippet maxLines="2"><![CDATA[The Clio streetcar line opened in 1867 and ended service in 1932. Also known as the &quot;C-L-10,&quot; this route once connected the Carrollton (uptown) and…]]></Snippet>    
+            <description><![CDATA[<a href="/items/show/2" class="view-item"><img src="http://neworleanshistorical.org/archive/thumbnails/53947d3a7e2f5ae982a7c08d9754e5a1.jpg" alt="&amp;quot;Route signs were red with white frosted letters,&amp;quot; according to Hennick and Charles in The Streetcars of New Orleans."/>
+</a>]]></description>
+            <Point>
+                <coordinates>-90.075695088391,29.942178405146</coordinates>
+            </Point>
+                    </Placemark>
+            </Document>
+</kml>

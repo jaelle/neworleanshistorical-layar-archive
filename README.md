@@ -1,6 +1,8 @@
 # NOLA History: a New Orleans Historical Layar archive
 
-An archive of Jaelle Scheuerman’s location-based augmented reality integration for **New Orleans Historical**, developed while she was Manager of Technology Initiatives at Tulane’s Newcomb College Institute and as part of an Augmented Reality course during her master’s studies in Human–Computer Interaction at Iowa State University. The project connected historical stories and photographs to their geographic locations, allowing people to encounter local history through the Layar mobile app.
+An archive of Jaelle Scheuerman’s location-based augmented reality integration for **New Orleans Historical**, developed while she was Manager of Technology Initiatives at Tulane’s Newcomb College Institute and as part of an Augmented Reality course during her master’s studies in Human–Computer Interaction at Iowa State University.
+
+The project connected historical stories and photographs to their geographic locations, allowing people to encounter local history through the Layar mobile app.
 
 The preserved experience appears as **NOLA History** in the screenshots below. A person could view nearby places, select a historical image, read a short description, and follow a link to the full story. In the camera view, historical material appeared over the present-day surroundings.
 
@@ -22,7 +24,7 @@ Both images are preserved original screenshots. The source and screenshots are a
 
 ## Project background and contribution
 
-As Manager of Technology Initiatives at Tulane’s Newcomb College Institute, Jaelle supported New Orleans Historical through technical setup and managing student interns who entered data for curated places. This repository preserves the Layar integration associated with that work.
+This repository preserves the Layar integration associated with that work.
 
 The integration made existing cultural content available through a different interface: geographically anchored points of interest and historical images in a mobile augmented reality browser. It connected the collection’s stories to the places they describe, while linking people back to New Orleans Historical for the full interpretation.
 

@@ -37,14 +37,13 @@ The historical research, stories, photographs, and source-site content belong to
 3. **Define the interactions.** A hotspot can load its historical image or open the corresponding story. The adapter supplies Layar-specific actions and display settings.
 4. **Return data to the app.** The PHP endpoint emits a JSON response that the Layar client could use to display the layer. The mobile client supplied the camera and location-based viewing experience.
 
-The custom adapter is preserved in `original/index.php`, alongside its backup and map snapshot. The surrounding source archive also contained Layar-provided example/library files; this repository keeps the project-specific New Orleans Historical folder and its assets.
+The custom adapter is preserved in `original/index.php`, alongside its map snapshot. The surrounding source archive also contained Layar-provided example/library files; this repository keeps the project-specific New Orleans Historical folder and its assets.
 
 ## What is preserved
 
 | File | Contents |
 | --- | --- |
 | `original/index.php` | Original KML-to-Layar PHP adapter. |
-| `original/index.php.bak` | Preserved backup version of the adapter. |
 | `original/map.xml` | Historical KML snapshot containing 67 places. |
 | `original/images/` | Original hotspot/display image assets. |
 | `screenshots/` | Original camera-overlay and nearby-list screenshots. |
